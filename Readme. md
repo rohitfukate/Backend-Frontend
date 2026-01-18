@@ -1,0 +1,17 @@
+# Inventory Management System Monorepo
+
+## Backend Setup
+
+1. cd backend
+2. python -m venv venv
+3. source venv/bin/activate
+4. pip install -r requirements.txt
+5. python manage.py migrate
+6. python manage.py runserver
+
+## Frontend Setup
+
+1. cd frontend
+2. npm install
+3. Set NEXT_PUBLIC_API_URL to your backend URL
+4. npm run dev
